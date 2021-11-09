@@ -1,0 +1,31 @@
+#!/bin/sh
+
+
+cmd="myirc.py"
+dir="`cd $(dirname $0);pwd`"
+PID=`ps -ef |grep $cmd |grep -v grep |awk '{print $2}'`
+#echo $PID
+cd $dir
+start_soft()
+{
+    $dir/$cmd  &
+}
+
+stop_soft()
+{
+
+    kill -9 $PID
+}
+
+case $1 in
+    start)
+        start_soft;;
+    stop)
+        stop_soft;;
+    restart)
+        stop_soft ; start_soft;;
+    status)
+        ps -ef |grep $cmd |grep -v grep;;
+    *)
+    echo error;;
+esac

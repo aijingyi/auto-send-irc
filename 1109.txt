@@ -1,0 +1,8 @@
+Working:
+        1. CI/CD test for nxp-imx8 board.
+        2. CI/CD test for WilsonCity board.
+        3. preempt-rt test for nxp-imx8 on lts21
+        4. debug failed ltp runs  on starlingx os
+Blocker: 
+        None
+Over
