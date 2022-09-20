@@ -1,0 +1,11 @@
+myirc -- scrum meeting send message automatically.
+
+Add your job status to latest.txt
+
+Update myirc.py with your linux name.
+my_nick = "kliang"
+
+Add crontab tasks:
+crontab -l
+30 9 * * 2 sh /home/kevin/scrum/runirc start
+20 10 * * 2 sh /home/kevin/scrum/runirc stop
