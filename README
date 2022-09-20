@@ -7,5 +7,5 @@ my_nick = "kliang"
 
 Add crontab tasks:
 crontab -l
-30 9 * * 2 sh /home/kevin/scrum/runirc start
-20 10 * * 2 sh /home/kevin/scrum/runirc stop
+30 9 * * 2 sh ~/scrum/runirc start
+20 10 * * 2 sh ~/scrum/runirc stop
